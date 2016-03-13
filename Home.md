@@ -2,7 +2,8 @@ chilipeppr_pause "command"
 
 Pick and Place Device PubSub
 
-```/suctionpump/gpio/1/on
+```
+/suctionpump/gpio/1/on
 /suctionpump/gpio/1/off
 /suctionpump/on
 /suctionpump/off
